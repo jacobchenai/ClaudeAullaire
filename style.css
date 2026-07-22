@@ -80,6 +80,43 @@ a { color: inherit; text-decoration: none; cursor: pointer; }
   background: var(--ivory);
 }
 
+/* ============ Preloader ============ */
+
+/* While the loader is up, freeze the page behind it */
+html.loading { overflow: hidden; }
+html.loading body { overflow: hidden; }
+
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--night);
+  opacity: 1;
+  transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+.loader--done {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader__crest {
+  width: clamp(4.5rem, 11vw, 7rem);
+  height: auto;
+  transform-origin: 50% 50%;
+  animation: loader-spin 1.5s cubic-bezier(0.6, 0.05, 0.28, 0.95) infinite;
+  filter: drop-shadow(0 8px 30px rgba(0, 0, 0, 0.5));
+}
+
+@keyframes loader-spin {
+  0% { transform: rotate(0deg) scale(0.96); }
+  50% { transform: rotate(180deg) scale(1.04); }
+  100% { transform: rotate(360deg) scale(0.96); }
+}
+
 /* ============ Shared components ============ */
 
 .btn {
@@ -1011,6 +1048,7 @@ html.menu-open .menu__foot { opacity: 1; }
   html { scroll-behavior: auto; }
   .cover { position: relative; }
   .cover__scrollline { animation: none; transform: none; }
+  .loader__crest { animation: none; transform: none; }
   .js [data-reveal] { opacity: 1; }
   *, *::before, *::after {
     transition-duration: 0.01ms !important;

@@ -9,6 +9,39 @@ const finePointer = window.matchMedia("(pointer: fine)").matches;
 
 let lenis = null;
 
+/* ---------- Preloader: spin the crest, then always reveal the hero ---------- */
+(() => {
+  const loader = document.getElementById("loader");
+  if (!loader) return;
+  document.documentElement.classList.add("loading");
+  const start = Date.now();
+  const MIN_MS = 900; // let the crest complete most of a turn before it lifts
+
+  const reveal = () => {
+    const wait = Math.max(0, MIN_MS - (Date.now() - start));
+    setTimeout(() => {
+      /* Open on the hero regardless of where the last visit left off */
+      window.scrollTo(0, 0);
+      if (lenis) {
+        lenis.scrollTo(0, { immediate: true });
+        lenis.start();
+      }
+      document.documentElement.classList.remove("loading");
+      loader.classList.add("loader--done");
+      loader.addEventListener(
+        "transitionend",
+        () => {
+          loader.style.display = "none";
+        },
+        { once: true }
+      );
+    }, wait);
+  };
+
+  if (document.readyState === "complete") reveal();
+  else window.addEventListener("load", reveal);
+})();
+
 /* ---------- Cover title: split "Aullaire" into characters ---------- */
 const coverLetters = document.querySelector(".cover__letters");
 const WORDMARK = "Aullaire";
@@ -87,6 +120,8 @@ if (prefersReducedMotion || typeof gsap === "undefined") {
     lenis.on("scroll", ScrollTrigger.update);
     gsap.ticker.add((time) => lenis.raf(time * 1000));
     gsap.ticker.lagSmoothing(0);
+    /* Hold scrolling until the preloader lifts */
+    if (document.documentElement.classList.contains("loading")) lenis.stop();
 
     /* Layout position via the offset chain: unlike bounding rects, it is
        immune to the transforms that pinning leaves on sections */

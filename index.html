@@ -10,8 +10,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Marcellus&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/crest.png">
   <link rel="stylesheet" href="style.css">
+  <script>
+    /* Always reopen on the hero: stop the browser from restoring the old
+       scroll position on refresh, and clear any section hash from the URL. */
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (window.location.hash) {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  </script>
   <noscript>
     <style>
+      .loader { display: none; }
       .nav__toggle { display: none; }
       .menu { position: static; height: auto; opacity: 1; visibility: visible; padding: 1rem; }
       .menu__nav a { font-size: 1.2rem; }
@@ -20,6 +29,11 @@
   </noscript>
 </head>
 <body>
+
+  <!-- ===== Preloader ===== -->
+  <div class="loader" id="loader">
+    <img class="loader__crest" src="assets/crest.png" alt="Aullaire" width="559" height="640">
+  </div>
 
   <!-- ===== Navigation: menu toggle + crest ===== -->
   <header class="nav">
