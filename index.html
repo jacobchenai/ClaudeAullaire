@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aullaire | All Encompassing</title>
+  <meta name="description" content="Aullaire is a boutique AI advisory firm. We train your team and build AI automations you own.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Marcellus&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/crest.png">
+  <link rel="stylesheet" href="style.css">
+  <noscript>
+    <style>
+      .nav__toggle { display: none; }
+      .menu { position: static; height: auto; opacity: 1; visibility: visible; padding: 1rem; }
+      .menu__nav a { font-size: 1.2rem; }
+      .menu__foot { display: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+
+  <!-- ===== Navigation: menu toggle + crest ===== -->
+  <header class="nav">
+    <button class="nav__toggle" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="nav__crest-link" href="#top" aria-label="Aullaire, home">
+      <img class="nav__crest" src="assets/crest.png" alt="" width="559" height="640">
+    </a>
+  </header>
+
+  <!-- ===== Menu overlay ===== -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__nav" aria-label="Menu">
+      <a href="#top"><span aria-hidden="true">I</span>Home</a>
+      <a href="#approach"><span aria-hidden="true">II</span>Approach</a>
+      <a href="#about"><span aria-hidden="true">III</span>About</a>
+      <a href="#focus"><span aria-hidden="true">IV</span>Focus</a>
+      <a class="menu__cta" href="https://calendly.com/aullaire-info/30min" target="_blank" rel="noopener">Book a call</a>
+    </nav>
+    <div class="menu__foot">
+      <img class="menu__wordmark" src="assets/wordmark-white.png" alt="Aullaire" width="922" height="305">
+      <div class="menu__contact">
+        <a href="mailto:info@aullaire.com?subject=Inquiry%20for%20Aullaire">info@aullaire.com</a>
+        <a href="https://www.linkedin.com/in/jacob-chen-ai" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ===== Cover ===== -->
+    <section class="cover" id="top" aria-label="Aullaire">
+      <div class="cover__bg" aria-hidden="true">
+        <img src="assets/horatii.jpg" alt="" width="1920" height="1362" fetchpriority="high">
+      </div>
+      <div class="cover__scrim" aria-hidden="true"></div>
+      <div class="cover__content">
+        <h1 class="cover__title" aria-label="Aullaire">
+          <span class="cover__letters" aria-hidden="true"></span>
+        </h1>
+        <img class="cover__underline" src="assets/underline.png" alt="" width="656" height="16">
+      </div>
+      <div class="cover__scrollcue" aria-hidden="true">Scroll<span class="cover__scrollline"></span></div>
+    </section>
+
+    <div class="page">
+
+      <!-- ===== Intro ===== -->
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="intro__tagline">All Encompassing</p>
+        <h2 class="intro__title" id="intro-title">
+          We don't stop at advice.<br><em>We build it and teach you.</em>
+        </h2>
+        <p class="intro__lede">
+          Aullaire is a boutique AI advisory firm specializing in educating
+          teams, advising leaders, and building high ROI AI automations inside
+          the tools you already use. You keep the systems, the skills, and
+          everything we build.
+        </p>
+      </section>
+
+      <!-- ===== Approach ===== -->
+      <section class="approach" id="approach" aria-labelledby="approach-title">
+        <div class="approach__pin">
+          <div class="approach__head">
+            <h2 class="approach__title" id="approach-title">Our<br>Approach</h2>
+          </div>
+
+          <div class="approach__stage">
+            <ol class="principles">
+              <li class="principle">
+                <span class="principle__ghost" aria-hidden="true">I</span>
+                <div class="principle__body">
+                  <h3>No Gilded Cages.</h3>
+                  <p>
+                    Your data, your systems, your keys. Everything we build runs
+                    on accounts you own. Nothing we make can ever be held over
+                    you.
+                  </p>
+                </div>
+              </li>
+              <li class="principle">
+                <span class="principle__ghost" aria-hidden="true">II</span>
+                <div class="principle__body">
+                  <h3>Built Within Your Walls.</h3>
+                  <p>
+                    No outside tools bolted on. We build inside your stack until
+                    the system fits like it was always there.
+                  </p>
+                </div>
+              </li>
+              <li class="principle">
+                <span class="principle__ghost" aria-hidden="true">III</span>
+                <div class="principle__body">
+                  <h3>Your People, Schooled.</h3>
+                  <p>
+                    Every build doubles as training. Your team learns the craft
+                    as we go, so the skill stays long after we leave.
+                  </p>
+                </div>
+              </li>
+              <li class="principle">
+                <span class="principle__ghost" aria-hidden="true">IV</span>
+                <div class="principle__body">
+                  <h3>Return, or It Doesn't Ship.</h3>
+                  <p>
+                    Every build has to earn its keep. If it can't prove itself in
+                    saved hours or new revenue, it doesn't ship.
+                  </p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="approach__rail" aria-hidden="true">
+              <span class="approach__track"><span class="approach__progress"></span></span>
+              <span class="approach__tick">I</span>
+              <span class="approach__tick">II</span>
+              <span class="approach__tick">III</span>
+              <span class="approach__tick">IV</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== About ===== -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__grid">
+          <div class="about__intro">
+            <span class="section-head__label">About Us</span>
+            <h2 class="about__title" id="about-title">About Us</h2>
+            <p>
+              Aullaire comes from the old word for all. We started with a simple
+              belief: the business using the AI should own the skill, not the
+              consultant selling it.
+            </p>
+            <p>
+              We run corporate AI workshops, advise on where the returns really
+              are, and build automations straight into your operations.
+              Everything is documented, taught, and handed over.
+            </p>
+            <a class="btn btn--ink" href="https://calendly.com/aullaire-info/30min" target="_blank" rel="noopener">Book a call</a>
+          </div>
+
+          <div class="about__faq">
+            <div class="faq">
+              <div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false">
+                  What do you actually build?
+                  <span class="faq__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq__a">
+                  <div class="faq__a-inner">
+                    <p>
+                      AI that handles the repetitive work: quoting, follow ups,
+                      reporting, data entry. It runs inside the tools you already
+                      use, and your team helps build it from day one.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false">
+                  How long does it take?
+                  <span class="faq__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq__a">
+                  <div class="faq__a-inner">
+                    <p>
+                      Your first system is usually live within weeks. Scope,
+                      timeline, and price are settled on the first call, before
+                      you pay anything.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false">
+                  Do I need to be technical?
+                  <span class="faq__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq__a">
+                  <div class="faq__a-inner">
+                    <p>
+                      No. If you can run an inbox, you can run this. We train
+                      your team as we go and write everything down in plain
+                      language.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false">
+                  Who owns what you build?
+                  <span class="faq__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq__a">
+                  <div class="faq__a-inner">
+                    <p>
+                      You do. Everything runs on your accounts, under your
+                      logins. If we walked away tomorrow, nothing would stop
+                      working.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false">
+                  What if it doesn't pay off?
+                  <span class="faq__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq__a">
+                  <div class="faq__a-inner">
+                    <p>
+                      Every build is measured in hours saved and revenue earned.
+                      If it isn't earning its keep, we keep working on it. You're
+                      never locked in.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Areas of Focus ===== -->
+      <section class="focus" id="focus" aria-labelledby="focus-title">
+        <div class="section-head section-head--center">
+          <span class="section-head__label">Areas of Focus</span>
+          <h2 class="section-head__title" id="focus-title">
+            The possibilities are endless.<br><em>Our discipline is not.</em>
+          </h2>
+        </div>
+
+        <div class="focus__grid">
+          <article class="focus__card" data-reveal>
+            <span class="focus__num" aria-hidden="true">I</span>
+            <h3>Counsel</h3>
+            <p>
+              Strategy, audits, and roadmaps. We find the few places where AI
+              actually pays in your business, and we tell you straight where it
+              doesn't.
+            </p>
+          </article>
+          <article class="focus__card" data-reveal>
+            <span class="focus__num" aria-hidden="true">II</span>
+            <h3>Atelier</h3>
+            <p>
+              Workshops and executive training. Working sessions that leave your
+              team confident enough to carry it on without us.
+            </p>
+          </article>
+          <article class="focus__card" data-reveal>
+            <span class="focus__num" aria-hidden="true">III</span>
+            <h3>Automation</h3>
+            <p>
+              High ROI systems built into your operations. Communication, back
+              office, and workflow automations, each held to a number.
+            </p>
+          </article>
+        </div>
+
+        <figure class="focus__art" data-parallax>
+          <img src="assets/homer.jpg" alt="A classical painting of Homer enthroned before a temple, surrounded by great artists and thinkers" width="1536" height="1226" loading="lazy">
+        </figure>
+
+        <div class="focus__veil" aria-hidden="true"></div>
+      </section>
+
+      <!-- ===== Closing hero ===== -->
+      <section class="cta" aria-labelledby="cta-title">
+        <figure class="cta__art" data-parallax-slow aria-hidden="true">
+          <img src="assets/napoleon.jpg" alt="" width="1543" height="1920" loading="lazy">
+        </figure>
+        <div class="cta__scrim" aria-hidden="true"></div>
+        <div class="cta__body">
+          <p class="cta__kicker">Empires are not inherited. They are engineered.</p>
+          <h2 class="cta__title" id="cta-title">
+            <a class="cta__button" href="https://calendly.com/aullaire-info/30min" target="_blank" rel="noopener">
+              <span class="cta__button-text">Let's&nbsp;talk<span class="cta__arrow" aria-hidden="true">→</span></span>
+              <span class="cta__button-underline" aria-hidden="true"></span>
+            </a>
+          </h2>
+        </div>
+        <footer class="cta__footer">
+          <img class="cta__footer-wordmark" src="assets/wordmark-white.png" alt="Aullaire" width="922" height="305">
+          <div class="cta__footer-mid">
+            <nav class="cta__footer-nav" aria-label="Footer">
+              <a href="#top">Home</a>
+              <a href="#approach">Approach</a>
+              <a href="#about">About</a>
+              <a href="#focus">Focus</a>
+            </nav>
+            <div class="cta__footer-contact">
+              <a href="mailto:info@aullaire.com?subject=Inquiry%20for%20Aullaire">info@aullaire.com</a>
+              <a href="https://calendly.com/aullaire-info/30min" target="_blank" rel="noopener">Book a call</a>
+              <a href="https://www.linkedin.com/in/jacob-chen-ai" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+            <p class="cta__trademark">© Aullaire MMXXVI</p>
+          </div>
+          <img class="cta__footer-crest" src="assets/crest.png" alt="" width="559" height="640">
+        </footer>
+      </section>
+
+    </div><!-- /.page -->
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
